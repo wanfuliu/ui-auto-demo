@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"核心用例：百度搜索，适配并行执行","3916","test_baidu_search_parallel[Web\u81ea\u52a8\u5316 \u4ece0\u642d\u5efa]","src.tests","2026-01-26","failed","2026-01-26","","test_baidu","",""
+"核心用例：百度搜索，适配并行执行","3560","test_baidu_search_parallel[UI\u81ea\u52a8\u5316 \u5e76\u884c\u6267\u884c]","src.tests","2026-01-26","failed","2026-01-26","","test_baidu","",""
+"核心用例：百度搜索，适配并行执行","3637","test_baidu_search_parallel[GitHub Actions CI/CD]","src.tests","2026-01-26","failed","2026-01-26","","test_baidu","",""
+"核心用例：百度搜索，适配并行执行","3131","test_baidu_search_parallel[Playwright Pytest]","src.tests","2026-01-26","failed","2026-01-26","","test_baidu","",""
+"核心用例：百度搜索，适配并行执行","3216","test_baidu_search_parallel[Docker \u5bb9\u5668\u5316]","src.tests","2026-01-26","failed","2026-01-26","","test_baidu","",""

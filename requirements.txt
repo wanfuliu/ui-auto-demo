@@ -1,0 +1,12 @@
+# 核心自动化框架
+playwright==1.41.2  # 兼容Python 3.8-3.12，适配3.12.x最新版
+# 测试框架+并行核心
+pytest==7.4.3  # 兼容Python 3.7-3.12，适配3.12.x最新版
+pytest-xdist==3.5.0  # 多线程并行核心库，兼容Python 3.7-3.12
+pytest-rerunfailures==11.1.2  # 失败重试，适配Python 3.7-3.12
+# 配置管理
+pyyaml==6.0.1  # 兼容Python 3.6-3.12
+# 报告（可视化）
+allure-pytest==2.13.2  # 兼容Python 3.7-3.12
+# 日志
+loguru==0.7.2  # 兼容Python 3.6-3.12

@@ -1,0 +1,9 @@
+# 被测系统基础地址
+base_url: "https://www.baidu.com"
+# 浏览器类型（chromium/firefox/webkit）
+browser: "chromium"
+# 超时时间（毫秒）
+timeout: 30000
+# 报告/截图路径
+report_path: "reports"
+screenshot_path: "reports/screenshots"
