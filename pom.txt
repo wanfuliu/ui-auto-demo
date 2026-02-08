@@ -10,3 +10,12 @@ ui-auto-demo/          # 项目根目录
 ├── pytest.ini         # Pytest全局配置（含并行执行配置）
 └── requirements.txt   # 已创建，依赖清单
 |__ pom.txt             #pom模型
+
+1.执行用例：D:\Langfang_Automation_Testing_Project\ui-auto-demo>pytest -m smoke -v --alluredir=./reports/allure-results
+2.生成报告：D:\Langfang_Automation_Testing_Project\ui-auto-demo>allure generate ./reports/allure-results -o ./reports/allure-report --clean
+3.查看报告：
+方法1：
+D:\Langfang_Automation_Testing_Project\ui-auto-demo\reports\allure-report>python -m http.server 8080
+打开网页输入：http://localhost:8080
+方法2：使用 allure serve 实时查看报告
+allure serve ./reports/allure-results
